@@ -1,1 +1,1 @@
-# Medical Practice Expense Reduction
+Blockchain solution designed to optimize medical practice spending through spend analysis, vendor negotiation tracking, contract review documentation, and savings implementation management. Uses Clarity smart contracts to maintain records of baseline spending, cost category analysis, identified savings opportunities, and actual realized savings across vendor relationships.
